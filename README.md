@@ -32,3 +32,15 @@ Theme mulai tampil di sesi yang dibuka setelah pemasangan.
 ## Lisensi
 
 [MIT](LICENSE)
+
+## Regenerating the scene
+
+The backdrop in `hooks/scene.ts` is generated from the Antigravity theme's assets
+([monarch-theme-agy-app](https://github.com/RidhuanDEV/monarch-theme-agy-app)): the default background
+traced into posterized vector layers, the Beru side-profile SVG cut into body and legs, and the Kaisel dragon.
+
+```
+uv run --no-project --with opencv-python-headless --with numpy python tools/trace_background.py "<agy>/assets/Lone Warrior Beneath the Blue Moon.png" bg.json 640 12 1.1 5
+python tools/build_beru.py "<agy>/tools/build_beru_sprite.py" 10 0.1 beru.json
+python tools/build_scene.py bg.json beru.json tools/kaisel.svg hooks/scene.ts
+```

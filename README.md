@@ -14,7 +14,7 @@ Theme hanya digambar di aplikasi desktop dan mobile Claude. Terminal dan editor 
 Di prompt sesi Claude Code di terminal:
 
 ```
-/plugin install shadow-monarch --marketplace RidhuanDEV/monarch-theme-claude-code
+/plugin install theme-monarch --marketplace RidhuanDEV/monarch-theme-claude-code
 ```
 
 Jawab `y` untuk menambahkan marketplace, lalu tekan Enter untuk memilih scope *user* (berlaku di semua sesi).
@@ -22,7 +22,7 @@ Jawab `y` untuk menambahkan marketplace, lalu tekan Enter untuk memilih scope *u
 Dari shell:
 
 ```
-claude plugin install shadow-monarch --marketplace RidhuanDEV/monarch-theme-claude-code
+claude plugin install theme-monarch --marketplace RidhuanDEV/monarch-theme-claude-code
 ```
 
 Di aplikasi desktop, tempat `/plugin` tidak tersedia: klik **+** di samping kotak prompt, pilih **Plugins**, **Add marketplace** dengan `RidhuanDEV/monarch-theme-claude-code`, lalu **Add plugin**.

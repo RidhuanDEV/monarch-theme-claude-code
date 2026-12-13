@@ -24,7 +24,7 @@ const { theme, problems } = makeColors({
   },
 })
 
-const SCENE_NAME = 'shadow-monarch'
+const SCENE_NAME = 'theme-monarch'
 
 // Night sky, blue moon, ridges and mist; two Kaisel ink dragons glide across the top band and
 // Beru keeps watch on the right cliff in his violet shadow aura. Pure vector, slow motion only.

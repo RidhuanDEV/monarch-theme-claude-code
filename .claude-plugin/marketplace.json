@@ -1,0 +1,6 @@
+{
+  "name": "monarch-theme-claude-code",
+  "owner": { "name": "RidhuanDEV" },
+  "description": "Shadow Monarch theme for the Claude Code desktop and mobile apps",
+  "plugins": [{ "name": "shadow-monarch", "source": "./" }]
+}
